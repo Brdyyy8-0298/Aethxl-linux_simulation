@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aethxl Linux</title>
+    <meta name="description" content="An independent, source-based Linux distribution simulated entirely in the browser with a real shell, POSIX-like filesystem, OpenRC init, eth source package manager, Vim, and TUI applications." />
+    <meta property="og:title" content="Aethxl Linux" />
+    <meta property="og:description" content="An independent, source-based Linux distribution simulated entirely in the browser with a real shell, POSIX-like filesystem, OpenRC init, eth source package manager, Vim, and TUI applications." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <style>
+      html, body {
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        background: #0c0c0c;
+        color: #cccccc;
+        font-family: "JetBrains Mono", "Fira Code", "Cascadia Mono", "Liberation Mono", "DejaVu Sans Mono", "Courier New", monospace;
+      }
+      #terminal {
+        position: fixed;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        padding: 4px;
+        box-sizing: border-box;
+        background: #0c0c0c;
+      }
+      .xterm {
+        height: 100%;
+      }
+      .xterm-viewport {
+        overflow-y: hidden !important;
+        background: #0c0c0c !important;
+      }
+      .xterm-viewport::-webkit-scrollbar {
+        display: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="terminal" data-testid="terminal-root" role="application" aria-label="Aethxl Linux Terminal"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

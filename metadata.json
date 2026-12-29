@@ -1,0 +1,6 @@
+{
+  "name": "Aethxl Linux",
+  "description": "An independent, source-based Linux distribution simulated entirely in the browser with a real shell, POSIX-like filesystem, OpenRC init, eth source package manager, Vim, and TUI applications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
